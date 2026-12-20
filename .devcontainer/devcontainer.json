@@ -13,7 +13,8 @@
                 "ms-toolsai.jupyter",
                 "ms-toolsai.datawrangler",
                 "ms-toolsai.vscode-ai",
-                "vincent-templier.vscode-netron"
+                "mechatroner.rainbow-csv",
+                "ms-vscode.cpptools-extension-pack"
             ]
         }
     },

@@ -7,8 +7,9 @@
         "ms-toolsai.jupyter",
         "ms-toolsai.datawrangler",
         "ms-toolsai.vscode-ai",
-        "ms-azuretools.vscode-bicep",
         "vincent-templier.vscode-netron",
-        "SonarSource.sonarlint-vscode"
+        "SonarSource.sonarlint-vscode",
+        "mechatroner.rainbow-csv",
+        "ms-vscode.cpptools-extension-pack"
     ]
 }

@@ -1,7 +1,8 @@
 {
     "name": "Machine Learning Repository",
     "build": {
-        "dockerfile": "Dockerfile"
+        "dockerfile": "Dockerfile",
+        "context": ".."
     },
     "customizations": {
         "vscode": {
